@@ -1,9 +1,6 @@
 # np-ui-color-picker
 Angular 9 Native color picker component.
 
-## NPM
-``$ npm install np-ui-color-picker``
-
 ## HTML
 ````html
 <np-ui-color-picker 
@@ -36,15 +33,3 @@ Angular 9 Native color picker component.
 ## Methods
 1.  `onChange()`  
     On change event binding for component.  
-
-## Other np-ui components for Angular
-1. [Data grid](https://www.npmjs.com/package/np-ui-data-grid)
-2. [Date picker](https://www.npmjs.com/package/np-ui-date-picker)
-3. [Time picker](https://www.npmjs.com/package/np-ui-time-picker)
-4. [Color picker](https://www.npmjs.com/package/np-ui-color-picker)
-
-## License
-This project is licensed under the MIT License.
-
-## Contributors
-![](https://raw.githubusercontent.com/NilavPatel/nilavpatel.github.io/master/images/logo-large.png)
