@@ -16,7 +16,7 @@ Angular 9 Native time picker component.
 2.  `disabled` : boolean  
     true/false - set component disabled  
 3.  `required` : boolean  
-    default value is false. add required attribute to input textbox.  
+    default value is false.  
 4.  `defaultOpen` : boolean  
     Set time picker default open or close.  
 5.  `is24Hours`: boolean  
