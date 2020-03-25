@@ -14,7 +14,7 @@ Angular 9 Native color picker component.
 2.  `disabled` : boolean  
     Set component is disabled or not.  
 3.  `required` : boolean  
-    Default value is false. add required attribute to input textbox.  
+    Default value is false.   
 4.  `defaultOpen` : boolean  
     Set color picker by default open or not.  
 5.  `colors` : string[]  
