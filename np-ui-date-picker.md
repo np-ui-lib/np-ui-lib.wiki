@@ -18,7 +18,7 @@ Angular 9 Native date picker component.
 3.  `disabled` : boolean  
     true/false - set component disabled.  
 4.  `required` : boolean  
-    default value is false. add required attribute to input textbox. 
+    default value is false.   
 5.  `defaultOpen` : boolean  
     default open datepicker, user can not close this. no textbox will be shown.  
 6.  `minDate` : Date  
