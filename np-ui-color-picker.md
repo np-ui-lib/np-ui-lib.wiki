@@ -1,8 +1,6 @@
 # np-ui-color-picker
 Angular 9 Native color picker component.
 
-## Check demo [Here](https://stackblitz.com/edit/np-ui-color-picker9)
-
 ## NPM
 ``$ npm install np-ui-color-picker``
 
