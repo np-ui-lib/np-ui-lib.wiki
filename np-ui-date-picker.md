@@ -1,11 +1,6 @@
 # np-ui-date-picker
 Angular 9 Native date picker component.
 
-## Check demo [Here](https://stackblitz.com/edit/np-ui-date-picker9)
-
-## NPM
-`$ npm i np-ui-date-picker`
-
 ## HTML
 ````html
 <np-ui-date-picker 
@@ -52,15 +47,3 @@ Angular 9 Native date picker component.
 ## Methods  
 1.  `onChange`  
     on change event binding.  
-
-## Other np-ui components for Angular
-1. [Data grid](https://www.npmjs.com/package/np-ui-data-grid)
-2. [Date picker](https://www.npmjs.com/package/np-ui-date-picker)
-3. [Time picker](https://www.npmjs.com/package/np-ui-time-picker)
-4. [Color picker](https://www.npmjs.com/package/np-ui-color-picker)
-
-## License
-This project is licensed under the MIT License.
-
-## Contributors
-![](https://raw.githubusercontent.com/NilavPatel/nilavpatel.github.io/master/images/logo-large.png)
