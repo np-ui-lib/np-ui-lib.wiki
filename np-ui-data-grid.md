@@ -1,9 +1,6 @@
 # np-ui-data-grid
 Data grid custom component for Angular 9 and 9+, Created using only Angular.
 
-## NPM
-`$ npm i np-ui-data-grid`
-
 ## Features
 * Maximum row handling capacity is upto 10,00,000 in client side mode
 * Client/Server side Paging
