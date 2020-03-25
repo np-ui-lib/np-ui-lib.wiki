@@ -1,11 +1,6 @@
 # np-ui-time-picker
 Angular 9 Native time picker component.
 
-## Check demo [Here](https://stackblitz.com/edit/np-ui-time-picker9)
-
-## NPM
-`$ npm install np-ui-time-picker`
-
 ## HTML
 ````html
 <np-ui-time-picker 
@@ -46,15 +41,3 @@ Angular 9 Native time picker component.
 1.  `onChange( newValue : string)`  
     value change event, fired when time value is changed.  
     in parameter new value will be parsed.  
-
-## Other np-ui components for Angular
-1. [Data grid](https://www.npmjs.com/package/np-ui-data-grid)
-2. [Date picker](https://www.npmjs.com/package/np-ui-date-picker)
-3. [Time picker](https://www.npmjs.com/package/np-ui-time-picker)
-4. [Color picker](https://www.npmjs.com/package/np-ui-color-picker)
-
-## License
-This project is licensed under the MIT License.
-
-## Contributors
-![](https://raw.githubusercontent.com/NilavPatel/nilavpatel.github.io/master/images/logo-large.png)
