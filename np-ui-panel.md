@@ -1,5 +1,5 @@
 # np-ui-panel
-Angular 9 Native panel component.
+Angular 9 Native Panel component.
 
 ## HTML
 ````html
