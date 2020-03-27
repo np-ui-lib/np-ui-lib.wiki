@@ -1,5 +1,5 @@
 # np-ui-switch
-Angular 9 Native switch component.
+Angular 9 Native Switch component.
 
 ## HTML
 ````html
