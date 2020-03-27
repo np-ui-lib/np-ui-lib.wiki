@@ -151,6 +151,10 @@ Data grid custom component for Angular 9 and 9+, Created using only Angular.
 27. `[selectRowOnClick]`: boolean
     To select/unselect row on click set this property to true.
 
+28. `[styleClass]`: string
+    Set CSS class to root element of component.
+
+
 ## Apis
 1.  `goToPage(pageNumber: number)`  
     set page given in argument as current page  
