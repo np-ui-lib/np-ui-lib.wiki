@@ -1,10 +1,10 @@
 # np-ui-auto-complete
-Angular 9 Native auto complete component.
+Angular 9 Native Auto Complete component.
 
 ## HTML
 ````html
-    <np-ui-auto-complete [(ngModel)]="auto1" [searchResult]="searchResult1" (onSearch)="onSearch1($event)">
-    </np-ui-auto-complete>
+<np-ui-auto-complete [(ngModel)]="auto1" [searchResult]="searchResult1" (onSearch)="onSearch1($event)">
+</np-ui-auto-complete>
 ````
 
 ## Properties
