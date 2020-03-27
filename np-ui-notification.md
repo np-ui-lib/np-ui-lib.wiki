@@ -1,5 +1,5 @@
 # np-ui-notification
-Angular 9 Native notification component.
+Angular 9 Native Notification component.
 
 ## HTML
 ````html
