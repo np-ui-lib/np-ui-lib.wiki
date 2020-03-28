@@ -11,7 +11,7 @@ import { NpUiColorPickerModule } from 'np-ui-lib';
 </np-ui-color-picker>
 ````
 ### Properties
-* `ngModel : string` **Required** 
+* `ngModel : string` **(Required to pass)** 
 * `disabled : boolean`
 * `required : boolean`
 * `placeholder : string`
