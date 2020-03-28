@@ -38,7 +38,7 @@ Minimum characters required to search.
 Add extra class on root element of component.
 ### Methods
 * `onChange(value : any)`  
-Change event
+Change event.
 * `onSearch(keyword : String)` **(Required)**  
 This method will be called when any search keyword changes.
 
