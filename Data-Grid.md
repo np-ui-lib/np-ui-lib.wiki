@@ -1,7 +1,6 @@
 # np-ui-data-grid
-Data grid custom component for Angular 9 and 9+, Created using only Angular.
-
-## Features
+## Angular 9 Native Data Grid component.
+### Features
 * Maximum row handling capacity is upto 10,00,000 in client side mode
 * Client/Server side Paging
 * Client/Server side Filtering
@@ -16,7 +15,7 @@ Data grid custom component for Angular 9 and 9+, Created using only Angular.
 * Resize columns width
 * OData support for server side
 
-## HTML
+### HTML
 ````html
 <np-ui-data-grid 
     [columns]="gridColumns" 
@@ -30,7 +29,7 @@ Data grid custom component for Angular 9 and 9+, Created using only Angular.
 </np-ui-data-grid>
 ````
 
-## Properties
+### Properties
 1.  `[columns]`  
     Example:
     ````javascript
@@ -151,7 +150,7 @@ Data grid custom component for Angular 9 and 9+, Created using only Angular.
 27. `[selectRowOnClick]`: boolean
     To select/unselect row on click set this property to true.
 
-## Apis
+### Apis
 1.  `goToPage(pageNumber: number)`  
     set page given in argument as current page  
       
@@ -233,7 +232,7 @@ Data grid custom component for Angular 9 and 9+, Created using only Angular.
 27. `removeAllSortings()`  
     remove all sortings from grid all columns.  
 
-## Methods  
+### Methods  
 1.  `onRowClick(event)`  
     bind on row click event.  
     event.data contains the data of clicked row.  
