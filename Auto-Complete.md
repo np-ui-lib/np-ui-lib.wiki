@@ -13,11 +13,11 @@ import { NpUiAutoCompleteModule } from 'np-ui-lib';
 </np-ui-auto-complete>
 ````
 ### Properties
-* `ngModel : any` **(Required)**
+* `ngModel : any` **(Required to pass)**
 * `disabled : boolean`    
 * `required : boolean`
 * `placeholder : string`
-* `searchResult : BehaviorSubject<any[]>` **(Required)**  
+* `searchResult : BehaviorSubject<any[]>` **(Required to pass)**  
 List of search result, Use **.next()** method of **BehaviorSubject** to pass data.
 * `allowCreateNew : boolean`  
 Allow new record if not exists in search result.
@@ -39,7 +39,7 @@ Add extra class on root element of component.
 ### Methods
 * `onChange(value : any)`  
 Change event.
-* `onSearch(keyword : String)` **(Required)**  
+* `onSearch(keyword : String)` **(Required to pass)**  
 This method will be called when any search keyword changes.
 
 ### Highlight search keyword
