@@ -5,12 +5,13 @@
 npm i np-ui-lib
 ````
 ### List of components:
-* [Data Grid](https://github.com/NilavPatel/np-ui-package/wiki/np-ui-data-grid)
-* [Date Picker](https://github.com/NilavPatel/np-ui-package/wiki/np-ui-date-picker)
-* [Time Picker](https://github.com/NilavPatel/np-ui-package/wiki/np-ui-time-picker)
-* [Color Picker](https://github.com/NilavPatel/np-ui-package/wiki/np-ui-color-picker)
-* [Switch](https://github.com/NilavPatel/np-ui-package/wiki/np-ui-switch)
-* [Notification](https://github.com/NilavPatel/np-ui-package/wiki/np-ui-notification)
-* [Auto Complete](https://github.com/NilavPatel/np-ui-package/wiki/np-ui-auto-complete)
-* [Panel](https://github.com/NilavPatel/np-ui-package/wiki/np-ui-panel)
+* [Data Grid](https://github.com/NilavPatel/np-ui-package/wiki/Data-Grid)
+* [Date Picker](https://github.com/NilavPatel/np-ui-package/wiki/Date-Picker)
+* [Time Picker](https://github.com/NilavPatel/np-ui-package/wiki/Time-Picker)
+* [Color Picker](https://github.com/NilavPatel/np-ui-package/wiki/Color-Picker)
+* [Switch](https://github.com/NilavPatel/np-ui-package/wiki/Switch)
+* [Notification](https://github.com/NilavPatel/np-ui-package/wiki/Notification)
+* [Auto Complete](https://github.com/NilavPatel/np-ui-package/wiki/Auto-Complete)
+* [Panel](https://github.com/NilavPatel/np-ui-package/wiki/Panel)
 ### [Check all demos here](https://github.com/NilavPatel/np-ui-package/tree/master/src/app)
+**Note:** In Demo all modules are imported from 'projects/np-ui-lib/src/public-api', which needs to be imported from 'np-ui-lib' package in real application.
