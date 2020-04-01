@@ -55,6 +55,6 @@ providers: [NpUiHightLightPipe]
 ````
 
 **Note :** Need to import below CSS from node modules to main style file.
-````ts
+````css
 @import "~@angular/cdk/overlay-prebuilt.css";
 ````
