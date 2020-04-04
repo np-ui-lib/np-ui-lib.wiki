@@ -53,8 +53,3 @@ And add pipe in providers.
 ````ts
 providers: [NpUiHightLightPipe]
 ````
-
-**Note :** Need to import below CSS from node modules to main style file.
-````css
-@import "~@angular/cdk/overlay-prebuilt.css";
-````
