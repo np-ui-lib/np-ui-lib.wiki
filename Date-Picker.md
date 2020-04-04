@@ -40,8 +40,3 @@ Add extra class on root element of component.
 ### Methods  
 * `onChange(value : Date)`  
 Change event
-
-**Note :** Need to import below CSS from node modules to main style file.
-````css
-@import "~@angular/cdk/overlay-prebuilt.css";
-````
