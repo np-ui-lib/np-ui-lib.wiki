@@ -22,4 +22,5 @@ Show button to remove.
 * `bodyHeight : number`  
 Set height to body of panel.  
 * `styleClass : string`  
-Add extra class on root element of component. 
+Add extra class on root element of component.   
+Use pre-defined classes like np-pn-success, np-pn-danger, np-pn-warning, np-pn-info.  
