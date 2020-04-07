@@ -16,6 +16,8 @@ npm i np-ui-lib
 * [Tooltip](https://github.com/NilavPatel/np-ui-package/wiki/Tooltip)
 * [Progress](https://github.com/NilavPatel/np-ui-package/wiki/Progress)
 * [Carousel](https://github.com/NilavPatel/np-ui-package/wiki/Carousel)
+* [Button](https://github.com/NilavPatel/np-ui-package/wiki/Button)
+* [Alert](https://github.com/NilavPatel/np-ui-package/wiki/Alert)
 
 ### Import css to your application:
 ````css
