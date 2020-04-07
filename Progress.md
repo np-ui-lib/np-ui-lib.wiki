@@ -13,6 +13,6 @@ import { NpUiProgressModule } from 'np-ui-lib';
 Percentage to show progress completed.
 * `styleClass: string`  
 Add extra class on root element of component.
-'np-pg-success', 'np-pg-error', 'np-pg-warning', 'np-pg-info' are pre-defined classes.
+'np-pg-success', 'np-pg-danger', 'np-pg-warning', 'np-pg-info' are pre-defined classes.
 * `indeterminate: boolean`  
 If indeterminate is set to true then loader will continuously running, no percentage value is required to set.
