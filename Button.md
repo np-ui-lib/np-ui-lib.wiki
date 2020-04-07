@@ -1,4 +1,5 @@
-## Buttons
+# Button
+### Buttons
 ````html
 <button class="np-btn np-border">Normal</button>
 <button class="np-btn np-btn-success">Success</button>
@@ -6,7 +7,7 @@
 <button class="np-btn np-btn-warning">Warning</button>
 <button class="np-btn np-btn-info">Info</button>
 ````
-## Button group
+### Button group
 ````html
 <div class="np-btn-group np-float-right">
    <button class="np-btn np-btn-sm np-border">Normal</button>
@@ -16,7 +17,7 @@
    <button class="np-btn np-btn-info np-btn-sm">Info</button>
 </div>
 ````
-## Buttons with badge
+### Buttons with badge
 ````html
 <div class="np-btn-group">
    <button class="np-btn np-border">Normal<span class="np-badge">5</span></button>
