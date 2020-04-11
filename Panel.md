@@ -11,16 +11,17 @@ import { NpUiPanelModule } from 'np-ui-lib';
 </np-ui-panel>
 ````
 ### Properties
-* `title : string` **(Required to pass)**  
+* `title : string | TemplateRef<any>` **(Required to pass)**  
 Title of panel, plain Text or HTML in string format.  
+Else pass reference of angular template.
 * `allowMinimize : boolean`  
 Show button to open/close.  
 * `allowZoom : boolean`  
 Show button to zoom in / zoom out.  
 * `allowRemove : boolean`  
 Show button to remove.  
-* `bodyHeight : number`  
-Set height to body of panel.  
+* `height : number`  
+Set max height to panel in px.  
 * `styleClass : string`  
 Add extra class on root element of component.   
 Use pre-defined classes like np-pn-success, np-pn-danger, np-pn-warning, np-pn-info.  
