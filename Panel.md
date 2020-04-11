@@ -14,6 +14,8 @@ import { NpUiPanelModule } from 'np-ui-lib';
 * `title : string | TemplateRef<any>` **(Required to pass)**  
 Title of panel, plain Text or HTML in string format.  
 Else pass reference of angular template.
+* `id: string` **(Required to pass)**  
+Set id to identify element.
 * `allowMinimize : boolean`  
 Show button to open/close.  
 * `allowZoom : boolean`  
