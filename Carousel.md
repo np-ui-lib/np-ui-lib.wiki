@@ -18,3 +18,5 @@ List of images and captions.
 Allow to automatic change slides.  
 * `slideChangeTime: number`  
 Set time to change slides automatically (default time is 5000ms). 
+* `styleClass: string`  
+Add extra class on root element of component.
