@@ -6,7 +6,7 @@ import { NpUiPanelModule } from 'np-ui-lib';
 ````
 ### HTML
 ````html
-<np-ui-panel [title]="title">
+<np-ui-panel [title]="title" id="pnlSecification">
    <!-- Content goes here -->
 </np-ui-panel>
 ````
