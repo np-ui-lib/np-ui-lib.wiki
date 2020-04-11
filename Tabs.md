@@ -22,6 +22,7 @@ Pass string id to identify element.
 * `active: boolean`  
 Set tab default active, only one active tab at a time.  
 On load time active tab content will be displayed.  
+If no active tab is set then first tab will be set as active which is not disabled.
 * `disabled: boolean`  
 Set tab disabled.
 * `height : number`  
