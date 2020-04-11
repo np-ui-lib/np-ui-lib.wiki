@@ -16,12 +16,12 @@ Title of panel, plain Text or HTML in string format.
 Else pass reference of angular template.
 * `id: string` **(Required to pass)**  
 Set id to identify element.
-* `allowMinimize : boolean`  
+* `allowToMinimize : boolean`  
 Show button to open/close.  
-* `allowZoom : boolean`  
+* `allowToZoom : boolean`  
 Show button to zoom in / zoom out.  
-* `allowRemove : boolean`  
-Show button to remove.  
+* `allowToClose : boolean`  
+Show button to close.  
 * `height : number`  
 Set max height to panel in px.  
 * `styleClass : string`  
