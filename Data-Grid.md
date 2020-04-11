@@ -147,10 +147,10 @@
 26. `[expandRowOnClick]`: boolean  
     To expand/collapse on row click set this property to true.  
 
-27. `[selectRowOnClick]`: boolean
-    To select/unselect row on click set this property to true.
+27. `[selectRowOnClick]`: boolean  
+    To select/unselect row on click set this property to true.  
 
-27. `[styleClass]`: string
+27. `[styleClass]`: string  
     Add extra class on root element of component.  
 
 ### Apis
