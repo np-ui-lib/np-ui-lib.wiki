@@ -12,9 +12,11 @@ Place this HTML in your root app component. Only one component per application.
 ### Model
 Class `NpUiNotification` from 'np-ui-lib'.
 Which has below properties:
-* `message : string` **(Required to pass)**
 * `type : string` **(Required to pass)**(Possible values are Success|Warning|Error|Info)
-* `header? : string`
+* `header? : string`  
+Header string or HTML.  
+* `message : string` **(Required to pass)**  
+String or HTML.
 * `autoCloseTimeout? : number` (default is 10000ms)(auto close time in milliseconds)
 ### Service
 Inject service `NpUiNotificationService` from 'np-ui-lib', to access methods in any component in app.
