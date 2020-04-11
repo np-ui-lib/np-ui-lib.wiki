@@ -7,7 +7,7 @@ import { NpUiAlertModule } from 'np-ui-lib';
 ### HTML
 ````html
 <np-ui-alert type="Success" showCloseButton="true">
-    Hi this is success alert message.
+   <!-- Content goes here -->
 </np-ui-alert>
 ````
 ### Properties
