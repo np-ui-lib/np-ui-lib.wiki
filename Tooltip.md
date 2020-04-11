@@ -26,3 +26,5 @@ Pass template reference to show in tooltip
 ````
 Pass either **tooltipText** or **tooltipTemplate**.
 * `placement : string` Possible values are left | right | top | bottom, default value is 'bottom'
+* `styleClass: string`  
+Add extra class on root element of component.  
