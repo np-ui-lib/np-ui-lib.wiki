@@ -27,5 +27,8 @@ constructor(private notificationService: NpUiNotificationService) { }
 var msg = new NpUiNotification({ message: "This is success", type: "Success" });
 this.notificationService.show(msg);
 ````
+### Properties
+* `styleClass: string`  
+Add extra class on root element of component.
 ### To change location of notification:
 Override `.np-nt-component` class to change location of notifications.
