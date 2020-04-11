@@ -1,29 +1,23 @@
-# Alert
-### Success
-````html
-<div class="np-alert np-alert-success">
-    <div class="np-alert-header">Success</div>
-    <div>This is success alert.</div>
-</div>
+# np-ui-alert
+## Angular 9 Native Alert component.
+### Import Module
+````ts
+import { NpUiAlertModule } from 'np-ui-lib';
 ````
-### Danger
+### HTML
 ````html
-<div class="np-alert np-alert-danger">
-    <div class="np-alert-header">Error</div>
-    <div>This is error alert.</div>
-</div>
+<np-ui-alert type="Success" showCloseButton="true">
+    Hi this is success alert message.
+</np-ui-alert>
 ````
-### Warning
-````html
-<div class="np-alert np-alert-warning">
-    <div class="np-alert-header">Warning</div>
-    <div>This is warning alert.</div>
-</div>
-````
-### Info
-````html
-<div class="np-alert np-alert-info">
-    <div class="np-alert-header">Info</div>
-    <div>This is info alert.</div>
-</div>
-````
+### Properties
+* `type: string` 
+Type of alert, possible values are Success | Error | Warning | Info.
+* `showCloseButton: boolean`  
+Show close button.  
+* `autoClose: boolean`   
+Allow to auto close.  
+* `autoCloseTimeout: boolean`   
+Auto close timeout in ms. Default is 10000 ms.  
+* `styleClass : string`  
+Add extra class on root element of component.   
