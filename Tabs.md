@@ -36,7 +36,7 @@ Use pre-defined classes like np-pn-success, np-pn-danger, np-pn-warning, np-pn-i
 ### Methods of np-ui-tabs component
 * `selectTabById(id: string)`   
 Select tab by id.  
-* `selectTabByIndex(id: string)`   
+* `selectTabByIndex(idx: number)`   
 Select tab by tab index, index start with 0.  
 * `showLoader()`   
 Show loader.
