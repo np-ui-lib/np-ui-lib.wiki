@@ -12,7 +12,8 @@ Place this HTML in your root app component. Only one component per application.
 ### Model
 Class `NpUiNotification` from 'np-ui-lib'.
 Which has below properties:
-* `type : string` **(Required to pass)**(Possible values are Success|Warning|Error|Info)
+* `type : string` **(Required to pass)**  
+(Possible values are Success | Error | Warning | Info)  
 * `header? : string`  
 Header string or HTML.  
 * `message : string` **(Required to pass)**  
