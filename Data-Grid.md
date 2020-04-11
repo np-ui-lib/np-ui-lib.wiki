@@ -150,6 +150,9 @@
 27. `[selectRowOnClick]`: boolean
     To select/unselect row on click set this property to true.
 
+27. `[styleClass]`: string
+    Add extra class on root element of component.  
+
 ### Apis
 1.  `goToPage(pageNumber: number)`  
     set page given in argument as current page  
