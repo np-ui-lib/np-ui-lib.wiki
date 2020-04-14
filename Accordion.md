@@ -25,6 +25,9 @@ Set max height to panel in px.
 ### Properties of np-ui-accordion component  
 * `defaultOpenIndex: number`  
 If default open index property is set then this panel will be set as open on load time.
+* `singleOpenAtOnce: boolean`  
+Set this to true, to open only one panel at a time, previous will be closed automatically.  
+Default value is false.  
 * `styleClass : string`  
 Add extra class on root element of component.   
 
