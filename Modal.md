@@ -26,13 +26,11 @@ Width of modal.
 * `styleClass: string`  
 Add extra class on root element of component.  
 
-### Methods
-* `open()`  
-Open modal.  
-* `close()`  
-Close modal.  
-
 ### Apis
+* `open()`  
+Open modal overlay.  
+* `close()`  
+Close modal overlay. 
 * `showLoader()`  
 Show loader in modal.  
 * `hideLoader()`  
