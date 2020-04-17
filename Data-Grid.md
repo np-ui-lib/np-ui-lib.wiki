@@ -24,7 +24,6 @@
     [masterDetailTemplate]="masterDetailTemplate" 
     [height]="400" 
     [width]="1000" 
-    [stickyHeader]="true"
     [multiRowSelectEnable]="true">
 </np-ui-data-grid>
 ````
@@ -48,69 +47,63 @@
     1.7 `rightAlignText` : boolean , to make text right aligned.  
     1.8 Filter event will fired on change event of filter input/filter type.  
   
-2.  `[dataSource]`  : BehaviorSubject<DataSource>
+1.  `[dataSource]`  : BehaviorSubject<DataSource>
     Where **DataSource** has below properties:  
     `data` : any[] => Array of data  
     `total` : number => Count of total records. (Only need to pass for server oprations)  
     `summary` : any => summary data object of any type  
     After data load, pass object of DataSource to this observable using .next() method.
     
-3.  `[isServerOperations]` : boolean => Set server opration true or false. Default value is false.    
+1.  `[isServerOperations]` : boolean => Set server opration true or false. Default value is false.    
     
-4.  `[multiColumnSortEnable]`  
+1.  `[multiColumnSortEnable]`  
     if set to true then multiple columns can be sorted. Need to set sortEnable = true in column too.  
     Default table is working on single column sort.  
   
-5.  `[height]`: number  
+1.  `[height]`: number  
     add number to set height of data grid in px (default height is auto)  
   
-6.  `[width]`: number  
+1.  `[width]`: number  
     add number to set width of data grid in px (default width is auto)  
   
-7.  `[key]`: string  
+1.  `[key]`: string  
     give primary column dataField as key. (default first column will be taken as key).  
-  
-8.  `[tableId]`: string  
-    set html attribute id to component  
-  
-9.  `[multiRowSelectEnable]` : boolean OR `[singleRowSelectEnable]` : boolean  
+ 
+1.  `[multiRowSelectEnable]` : boolean OR `[singleRowSelectEnable]` : boolean  
     Will show checkboxes in first column to select single/multiple rows.  
       
-10.  `[masterDetailTemplate]` : TemplateRef<any>  
+1.  `[masterDetailTemplate]` : TemplateRef<any>  
     Pass TemplateRef<any> type object to above attribute to dispay master child grid.  
-    if masterDetailTemplate is passed then +, - icons will be displayed to open/close child view.  
+    if masterDetailTemplate is passed then +, - icons will be displayed to open/close child view.   
       
-11. `[stickyHeader]` : boolean  
-    If true then header will stick on top when scroll grid vertically.  
-      
-12. `[showColumnChooser]` : boolean  
+1. `[showColumnChooser]` : boolean  
     want to show button for column chooser or not.  
     if set to true then on top of the data grid one button is avalable,  
     where list of columns will be shown with Check boxes.  
     On selecting check boxes columns will be show/hide.  
     Column drag and drop is also given inside column chooser.  
       
-13. `[title]` : string  
+1. `[title]` : string  
     give title to datagrid  
     type is string.  
       
-14. `[enableStateStoring]` : boolean  
+1. `[enableStateStoring]` : boolean  
     enable state storing or not, default is false.  
     if state storing is enabled then only controls are visible for state storing.  
       
-15. `[noDataMessage]` : string  
+1. `[noDataMessage]` : string  
     Message will be displayed if no data found for data grid.  
     Default value is "No Data Found."  
       
-16. `[showFilters]` : boolean  
+1. `[showFilters]` : boolean  
     default value of show filters is true, this is only used to show/hide row of filters.  
     If any visible column is defined with filterEnable true then filters will be shown for that column,  
     but using this showFilter property you can show/hide whole row of filters.  
       
-17. `[showSummary]`  
+1. `[showSummary]`  
     default value is false. To show/hide summary at footer of datagrid.  
   
-18. `[summaryTemplate]` : TemplateRef<any>  
+1. `[summaryTemplate]` : TemplateRef<any>  
     Template reference for summary at footer of datagrid.  
     **CLIENT SIDE**  
     To show summary in client side pass summary variable in DataSource.summary.  
@@ -119,120 +112,126 @@
     To show summary in client side pass summary variable in CustomStore.summary.  
     Which data is accessible in template context.  
       
-19. `[allowColumnReorder]`: boolean
+1. `[allowColumnReorder]`: boolean
     Set allow columns reorder or not
       
-20. `[allowColumnResize]`: boolean
+1. `[allowColumnResize]`: boolean
     Set allow columns resize or not
 
-21. `[isODataOperations]` : boolean
+1. `[isODataOperations]` : boolean
     Default value is false, if this option is set to true, then in **onLoadData** argument odataQuery is passed.  
     Which will be used in fetching data using OData.
 
-22. `[allowExportToCSV]` : boolean  
+1. `[allowExport]` : boolean  
     Default value is false, if this option is set to true, then in toolbar button is visible with CSV file icon,  
     On clicking this button it will download file with all data in .csv format.
     For Client side => all data is available in file.
-    For Server side => it will call to onLoadData to retrive all data, and then download file with all data.
+    For Server side => it will call to onLoadData to retrive all data, and then download file with all data.  
 
-23. `[showToolBar]` : boolean  
+1. `[isServerExport]` : boolean  
+    Is export on server side or client side, In client side file will be downloaded with all data.  
+    In server side, `onServerExport` API will be called, in which load parameters will be passed, Where file need to be 
+    downloaded from server.
+
+1. `[showToolBar]` : boolean  
     Default value is false, if this option is set to true, then toolbar will be visible. This property must be set true to utilize export to CSV, show/hide filters button, column chooser, and state management.
       
-24. `[pageSize]` : number
+1. `[pageSize]` : number
     Set pagesize as default.
   
-25. `[singleRowExpand]`: boolean  
+1. `[singleRowExpand]`: boolean  
     To expand/collapse only single row set this property to true.
 
-26. `[expandRowOnClick]`: boolean  
+1. `[expandRowOnClick]`: boolean  
     To expand/collapse on row click set this property to true.  
 
-27. `[selectRowOnClick]`: boolean  
+1. `[selectRowOnClick]`: boolean  
     To select/unselect row on click set this property to true.  
 
-27. `[styleClass]`: string  
+1. `[styleClass]`: string  
     Add extra class on root element of component.  
 
 ### Apis
 1.  `goToPage(pageNumber: number)`  
     set page given in argument as current page  
       
-2.  `getSelectedRowKeys()`  
+1.  `getSelectedRowKeys()`  
     get selected rows  
       
-3.  `reset()`  
+1.  `reset()`  
     reset data grid (remove sorting, filtering, selection)  
       
-4.  `sortByColumn(dataField: string, direction: SortDirections)`  
+1.  `sortByColumn(dataField: string, direction: SortDirections)`  
     sort by column and direction  
       
-5.  `filterByColumn(dataField: string, keyword: string, type: FilterTypes)`  
+1.  `filterByColumn(dataField: string, keyword: string, type: FilterTypes)`  
     filter by column name and keyword. Keyword will be based on datatype of column.  
       
-6.  `selectAll()`  
+1.  `selectAll()`  
     select all rows  
       
-7.  `deSelectAll()`  
+1.  `deSelectAll()`  
     deselect all rows  
       
-8.  `showLoader()`  
+1.  `showLoader()`  
     show loader icon into grid UI  
       
-9.  `hideLoader()`  
+1.  `hideLoader()`  
     hide loader icon from grid UI  
       
-10. `showColumnByIndex(idx: number)`  
+1. `showColumnByIndex(idx: number)`  
     show column by index value. Start with index 0.  
       
-11. `hideColumnByIndex(idx: number)`  
+1. `hideColumnByIndex(idx: number)`  
     hide column by index value. Start with index 0.  
       
-12. `hideColumnByDataField(dataField: string)`  
+1. `hideColumnByDataField(dataField: string)`  
     show column by field value  
       
-13. `showColumnByDataField(dataField: string)`  
+1. `showColumnByDataField(dataField: string)`  
     hide column by field value  
       
-14. `getTotalRows()`  
+1. `getTotalRows()`  
     returns total rows count.  
       
-15. `getCurrentPageNumber()`  
+1. `getCurrentPageNumber()`  
     returns current page number.  
       
-16. `getPageSize()`  
+1. `getPageSize()`  
     returns page size.  
       
-17. `getTotalPages()`  
+1. `getTotalPages()`  
     returns number of total pages in grid  
       
-18. `closeAllChild()`  
+1. `closeAllChild()`  
     close all open childs  
       
-19. `getFilterColumns()`  
+1. `getFilterColumns()`  
     get filter columns list  
       
-20. `getSortColumns()`  
+1. `getSortColumns()`  
     get sort columns list  
-21. `getColumns()`  
+
+1. `getColumns()`  
     get columns list with current configurations  
       
-22. `setColumns(columns: Column[])`  
+1. `setColumns(columns: Column[])`  
     set columns configurations to data grid.  
       
-23. `getAllState()`  
+1. `getAllState()`  
     get all state data which stored in data grid  
      
-24. `setAllState(states: State[])`  
+1. `setAllState(states: State[])`  
     set list of state to data grid.  
     parameter is array of State object.  
       
-25. `refresh()`  
+1. `refresh()`  
     refresh current view data only.  
       
-26. `removeAllFilters()`  
+1. `removeAllFilters()`  
     remove all filters from grid all columns.  
      
-27. `removeAllSortings()`  
+1. `removeAllSortings()`  
     remove all sortings from grid all columns.  
 
 ### Methods  
@@ -240,23 +239,23 @@
     bind on row click event.  
     event.data contains the data of clicked row.  
       
-2.  `onSelect(event)`  
+1.  `onSelect(event)`  
     bind on row select event  
     fires when user select any row/ select all rows.  
     event.data contains the selected row key/keys.  
       
-3.  `onDeselect(event)`  
+1.  `onDeselect(event)`  
     bind on row de-select event  
     fires when user de select any row or deselect all rows.  
     event.data contains the de selected row key/keys  
       
-4.  `onInit()`  
+1.  `onInit()`  
     event fired at view initialization start.  
       
-5.  `onAfterInit()`  
+1.  `onAfterInit()`  
     event fired after view initialize.  
       
-6.  `onLoadData(optaions : loadOptions)` 
+1.  `onLoadData(optaions : loadOptions)` 
     This function has parameters like `pageNumber`, `pageSize`, `sortColumns`, `filterColumns`.  
     Where `sortColumns` is an array of {dataField : string, sortDirection: string}.  
         possible values for sortDirection are asc, desc.  
@@ -267,5 +266,8 @@
     possible values for **filterOperator** are startswith, endswith, contains, gt, lt, ge, le, eq, ne.  
     possible values for **dataType** are number, string, date, boolean.  
   
-7.  `onStatesUpdate()`
+1.  `onStatesUpdate()`
     On Add/Save/Delete of state this function will be called.
+
+1.  `onServerExport(optaions : loadOptions)`
+    If `isServerExport` is set to true, then on clicking export button this method will be called which contains loadoptions as parameter.
