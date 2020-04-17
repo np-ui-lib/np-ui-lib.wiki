@@ -9,14 +9,17 @@ import { NpUiCarouselModule } from 'np-ui-lib';
 <np-ui-carousel [items]="items"></np-ui-carousel>
 ````
 ### Properties
-* `items: CarouselItem[]`  
-List of images and captions.  
-**CarouselItem** contains below properties:  
-1. `imageUrl: String`
-1. `caption: string`
-* `automaticSlideChange: boolean`  
+* `items: any[]`  
+List of items to iterate in carousel.
+* `itemTemplate: TemplateRef<any>`  
+Pass template to show carousel item.
+* `autoPlay: boolean`  
 Allow to automatic change slides.  
-* `slideChangeTime: number`  
+* `autoPlayInterval: number`  
 Set time to change slides automatically (default time is 5000ms). 
+* `visibleNum: number`  
+Visible slides number at once.  
+* `currentPage: number`  
+Current page number to load time.  
 * `styleClass: string`  
-Add extra class on root element of component.
+Add extra class on root element of component.  
