@@ -18,7 +18,7 @@ import { NpUiTagsModule } from 'np-ui-lib';
 * `disabled : boolean`    
 * `required : boolean`
 * `placeholder : string`
-* `isServerSide: boolean`
+* `isServerSide: boolean`  
 Is data needs to search from server side or not. If set to true then `onSearch` api will be called on searching tags.
 If this property is set to false then `searchResult` needs to pass on load time.
 * `searchResult : BehaviorSubject<any[]>` **(Required to pass)**  
