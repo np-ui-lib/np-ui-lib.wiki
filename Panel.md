@@ -6,7 +6,7 @@ import { NpUiPanelModule } from 'np-ui-lib';
 ````
 ### HTML
 ````html
-<np-ui-panel [title]="title" id="pnlSecification">
+<np-ui-panel [title]="title" [id]="'pnlDetails'">
    <!-- Content goes here -->
 </np-ui-panel>
 ````
@@ -16,6 +16,10 @@ Title of panel, plain Text or HTML in string format.
 Else pass reference of angular template.
 * `id: string` **(Required to pass)**  
 Set id to identify element.
+* `disabled: boolean`  
+Set panel disabled. Default value is false.
+* `isOpen: boolean`  
+Set panel expand or collapse. Default value is true. as by default panel will be displayed open.
 * `allowToMinimize : boolean`  
 Show button to open/close.  
 * `allowToZoom : boolean`  
