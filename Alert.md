@@ -11,7 +11,7 @@ import { NpUiAlertModule } from 'np-ui-lib';
 </np-ui-alert>
 ````
 ### Properties
-* `type: string` 
+* `type: string`  
 Type of alert, possible values are Success | Error | Warning | Info.
 * `showCloseButton: boolean`  
 Show close button.  
