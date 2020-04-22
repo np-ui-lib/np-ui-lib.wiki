@@ -17,6 +17,8 @@ Set to true for showing striped ui for progress bar.
 Set to true for showing animated ui for progress bar.  
 * `indeterminate: boolean`  
 If indeterminate is set to true then loader will continuously running, no percentage value is required to set.  
+* `showLable: boolean`  
+Show percentage label for current progress or not.  
 * `styleClass: string`  
 Add extra class on root element of component.  
 'np-pg-success', 'np-pg-danger', 'np-pg-warning', 'np-pg-info' are pre-defined classes.  
