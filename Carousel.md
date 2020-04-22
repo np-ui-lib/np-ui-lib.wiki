@@ -18,8 +18,16 @@ Allow to automatic change slides.
 * `autoPlayInterval: number`  
 Set time to change slides automatically (default time is 5000ms). 
 * `visibleNum: number`  
-Visible slides number at once.  
+Visible slides number at once. Default value is 1. 
+* `scrollNum: number`  
+Number of slide to scroll on click of next and prev button click. Default value is 1. 
 * `currentPage: number`  
-Current page number to load time.  
+Which page number to be display on load time.  
+* `pauseOnHover: boolean`  
+Pause on hover or not, only for autoplay slides.  
+* `showNavigationArrows: boolean`  
+Show navigation buttons or not.  
+* `showNavigationIndicators: boolean`  
+Show navigation indicators or not.  
 * `styleClass: string`  
 Add extra class on root element of component.  
