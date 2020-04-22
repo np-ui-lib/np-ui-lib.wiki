@@ -9,9 +9,9 @@ import { NpUiCarouselModule } from 'np-ui-lib';
 <np-ui-carousel [items]="items"></np-ui-carousel>
 ````
 ### Properties
-* `items: any[]`  
+* `items: any[]` **(Required to pass)**  
 List of items to iterate in carousel.
-* `itemTemplate: TemplateRef<any>`  
+* `itemTemplate: TemplateRef<any>` **(Required to pass)**  
 Pass template to show carousel item.
 * `autoPlay: boolean`  
 Allow to automatic change slides.  
