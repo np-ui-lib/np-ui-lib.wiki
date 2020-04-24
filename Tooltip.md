@@ -1,12 +1,12 @@
-# np-ui-tooltip
+# np-tooltip
 ## Angular 9 Native Tooltip component.
 ### Import Module
 ````ts
-import { NpUiTooltipModule } from 'np-ui-lib';
+import { NpTooltipModule } from 'np-ui-lib';
 ````
 ### HTML
 ````html
-<span np-ui-tooltip [text]="'This is left tooltip.'" [placement]="'left'">
+<span np-tooltip [text]="'This is left tooltip.'" [placement]="'left'">
     Hover me for left tooltip
 </span>
 ````
@@ -14,9 +14,8 @@ import { NpUiTooltipModule } from 'np-ui-lib';
 * `text: string | TemplateRef<any>`  
 string text to show on tooltip
 ````html
-    <span np-ui-tooltip [text]="tooltipBottom" [placement]="'bottom'">
-        Hover me for bottom
-        tooltip
+    <span np-tooltip [text]="tooltipBottom" [placement]="'bottom'">
+        Hover me for bottom tooltip
         <ng-template #tooltipBottom>
             <i>This is bottom tooltip.</i>
         </ng-template>
