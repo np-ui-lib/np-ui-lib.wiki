@@ -1,4 +1,4 @@
-# np-ui-data-grid
+# np-data-grid
 ## Angular 9 Native Data Grid component.
 ### Features
 * Maximum row handling capacity is upto 10,00,000 in client side mode
@@ -15,9 +15,14 @@
 * Resize columns width
 * OData support for server side
 
+### Import Module
+````ts
+import { NpUiDataGridModule } from 'np-ui-lib';
+````
+
 ### HTML
 ````html
-<np-ui-data-grid 
+<np-data-grid 
     [columns]="gridColumns" 
     [dataSource]="gridDataSource" 
     [multiColumnSortEnable]="true"
@@ -25,7 +30,7 @@
     [height]="400" 
     [width]="1000" 
     [multiRowSelectEnable]="true">
-</np-ui-data-grid>
+</np-data-grid>
 ````
 
 ### Properties
