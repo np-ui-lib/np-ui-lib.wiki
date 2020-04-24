@@ -1,13 +1,14 @@
-# np-ui-date-picker
+# np-date-picker
 ## Angular 9 Native date picker component.
+### Import Module
 ````ts
-import { NpUiDatePickerModule } from 'np-ui-lib';
+import { NpDatePickerModule } from 'np-ui-lib';
 ````
 ### HTML
 ````html
-<np-ui-date-picker 
+<np-date-picker 
     [(ngModel)]="startDate">
-</np-ui-date-picker>
+</np-date-picker>
 ````
 ### Properties
 * `ngModel : Date` **(Required to pass)**
