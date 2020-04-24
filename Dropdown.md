@@ -21,7 +21,7 @@ List of items to show in dropdown.
 * `displayKey : string`  
 Name of the property which need to display. Need to pass when search result is type of any[].
 * `itemTemplate : TemplateRef<any>`  
-Template to show in search results. Where **item** is each record from search result, and **keyword** is search keyword.
+Template to show in search results. Where **item** is each record from result.
 ````HTML
     <ng-template #itemTemplate let-item="item">
         <span [innerHTML]="item.name></span><span> ({{item.id}})</span>
