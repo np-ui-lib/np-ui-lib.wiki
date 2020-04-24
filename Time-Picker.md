@@ -1,14 +1,14 @@
-# np-ui-time-picker
+# np-time-picker
 ## Angular 9 Native time picker component.
 ### Import Module
 ````ts
-import { NpUiTimePickerModule } from 'np-ui-lib';
+import { NpTimePickerModule } from 'np-ui-lib';
 ````
 ### HTML
 ````html
-<np-ui-time-picker 
+<np-time-picker 
     [(ngModel)]="startTime">
-</np-ui-time-picker>
+</np-time-picker>
 ````
 ### Properties
 * `ngModel : string`**(Required to pass)**
