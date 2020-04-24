@@ -23,7 +23,7 @@ List of search result, Use **.next()** method of **BehaviorSubject** to pass dat
 Allow new record if not exists in search result.
 * `displayKey : string`  
 Name of the property which need to display. Need to pass when search result is type of any[].
-* `optionTemplate : TemplateRef<any>`  
+* `itemTemplate : TemplateRef<any>`  
 Template to show in search results. Where **item** is each record from search result, and **keyword** is search keyword.
 ````HTML
     <ng-template #optionTemplateRef let-item="item" let-keyword="keyword">
