@@ -1,19 +1,19 @@
-# np-ui-tabs
+# np-tabs
 ## Angular 9 Native tabs component.
 ### Import Module
 ````ts
-import { NpUiTabsModule } from 'np-ui-lib';
+import { NpTabsModule } from 'np-ui-lib';
 ````
 ### HTML
 ````html
-<np-ui-tabs>
-    <np-ui-tab [id]="'tabDetails'" [title]="'Details'">
+<np-tabs>
+    <np-tab [id]="'tabDetails'" [title]="'Details'">
         <!-- tab Content goes here -->
-    </np-ui-tab>
+    </np-tab>
       <!-- Add other tabs like above -->
-</np-ui-tabs>
+</np-tabs>
 ````
-### Properties of np-ui-tab component
+### Properties of np-tab component
 * `title : string | TemplateRef<any>` **(Required to pass)**  
 Title of panel, plain Text or HTML in string format.  
 Else pass reference of angular template.
@@ -28,12 +28,12 @@ Set tab disabled.
 * `height : number`  
 Set max height to tab in px.  
 
-### Properties of np-ui-tabs component
+### Properties of np-tabs component
 * `styleClass : string`  
 Add extra class on root element of component.   
 Use pre-defined classes like np-pn-success, np-pn-danger, np-pn-warning, np-pn-info.  
 
-### Methods of np-ui-tabs component
+### Methods of np-tabs component
 * `selectTabById(id: string)`   
 Select tab by id.  
 * `selectTabByIndex(idx: number)`   
@@ -43,7 +43,7 @@ Show loader.
 * `hideLoader()`   
 Hide loader.
 
-### Apis of np-ui-tabs component
-* `onTabChange(tab : NpUiTabComponent)`  
+### Apis of np-tabs component
+* `onTabChange(tab : NpTabComponent)`  
 This method will be called on every tab change and active tab will be passed in argument.
 Lazy loading of data can be achieved using this method.
