@@ -1,14 +1,14 @@
-# np-ui-color-picker
+# np-color-picker
 ## Angular 9 Native color picker component.
 ### Import Module
 ````ts
-import { NpUiColorPickerModule } from 'np-ui-lib';
+import { NpColorPickerModule } from 'np-ui-lib';
 ````
 ### HTML
 ````html
-<np-ui-color-picker 
+<np-color-picker 
     [(ngModel)]="currentColor">
-</np-ui-color-picker>
+</np-color-picker>
 ````
 ### Properties
 * `ngModel : string` **(Required to pass)** 
