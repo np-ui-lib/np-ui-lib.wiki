@@ -1,14 +1,14 @@
-# np-ui-alert
+# np-alert
 ## Angular 9 Native Alert component.
 ### Import Module
 ````ts
-import { NpUiAlertModule } from 'np-ui-lib';
+import { NpAlertModule } from 'np-ui-lib';
 ````
 ### HTML
 ````html
-<np-ui-alert type="Success" showCloseButton="true">
+<np-alert type="Success" showCloseButton="true">
    <!-- Content goes here -->
-</np-ui-alert>
+</np-alert>
 ````
 ### Properties
 * `type: string`  
