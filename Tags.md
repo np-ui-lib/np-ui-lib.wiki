@@ -1,17 +1,17 @@
-# np-ui-tags
+# np-tags
 ## Angular 9 Native Tags component.
 ### Import Module
 ````ts
-import { NpUiTagsModule } from 'np-ui-lib';
+import { NpTagsModule } from 'np-ui-lib';
 ````
 ### HTML
 ````html
-    <np-ui-tags 
+    <np-tags 
         [(ngModel)]="tags1" 
         [searchResult]="searchResult1" 
         [isServerSide]="true" 
         (onSearch)="onSearch1($event)">
-    </np-ui-tags>
+    </np-tags>
 ````
 ### Properties
 * `ngModel : any[]` **(Required to pass)**
@@ -31,7 +31,7 @@ Name of the property which need to display. Need to pass when search result is t
 Template to show in search results. Where **item** is each record from search result, and **keyword** is search keyword.
 ````HTML
     <ng-template #optionTemplateRef let-item="item" let-keyword="keyword">
-        <span [innerHTML]="item.name | npUiHighLight : keyword"></span><span> ({{item.age}})</span>
+        <span [innerHTML]="item.name | npHighLight : keyword"></span><span> ({{item.age}})</span>
     </ng-template>
 ````
 * `maxResultLimit : number`  
@@ -51,9 +51,9 @@ This method will be called when any search keyword changes.
 * For template based tags need to set highlight pipe as shown in example above.  
 To use highlight in templates, import below in root module,
 ````ts
-import { NpUiHightLightPipe, NpUiUtility } from 'np-ui-lib';
+import { NpHightLightPipe, NpUtility } from 'np-ui-lib';
 ````
 And add pipe in providers.
 ````ts
-providers: [NpUiHightLightPipe]
+providers: [NpHightLightPipe]
 ````
