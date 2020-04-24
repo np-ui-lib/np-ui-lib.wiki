@@ -1,12 +1,12 @@
-# np-ui-popover
+# np-popover
 ## Angular 9 Native Popover component.
 ### Import Module
 ````ts
-import { NpUiPopoverModule } from 'np-ui-lib';
+import { NpPopoverModule } from 'np-ui-lib';
 ````
 ### HTML
 ````html
-    <a np-ui-popover 
+    <a np-popover 
         [header]="'This is link A'" 
         [body]="'Description of Link A.'">
         Link A
@@ -27,11 +27,11 @@ Add extra class on root element of component.
 ### Apis
 To access Apis declare variable like below
 ````HTML
-    <a np-ui-popover #myPopoverD="NpUiPopoverDirective" [header]="'This is link D'" [body]="myPopoverDBody" 
+    <a np-popover #myPopoverD="NpPopoverDirective" [header]="'This is link D'" [body]="myPopoverDBody" 
      [showOnClick]="true">Link D</a>
 ````
 ````ts
-  @ViewChild("myPopoverD") myPopoverD: NpUiPopoverDirective;
+  @ViewChild("myPopoverD") myPopoverD: NpPopoverDirective;
   myPopoverD.show();
   myPopoverD.close();
 ````
