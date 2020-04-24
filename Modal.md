@@ -1,4 +1,4 @@
-# np-ui-modal
+# np-modal
 ## Angular 9 Native Modal component.
 ### Import Module
 ````ts
@@ -6,17 +6,17 @@ import { NpUiModalModule } from 'np-ui-lib';
 ````
 ### HTML
 ````html
-<np-ui-modal>
-    <np-ui-modal-header>
+<np-modal>
+    <np-modal-header>
         <!-- Header content -->
-    </np-ui-modal-header>
-    <np-ui-modal-content>
+    </np-modal-header>
+    <np-modal-content>
        <!-- Body content -->
-    </np-ui-modal-content>
-    <np-ui-modal-footer>
+    </np-modal-content>
+    <np-modal-footer>
        <!-- Footer content -->
-    </np-ui-modal-footer>
-</np-ui-modal>
+    </np-modal-footer>
+</np-modal>
 ````
 ### Properties
 * `height: number`  
