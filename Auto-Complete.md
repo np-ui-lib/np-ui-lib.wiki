@@ -1,16 +1,16 @@
-# np-ui-auto-complete
+# np-auto-complete
 ## Angular 9 Native Auto Complete component.
 ### Import Module
 ````ts
-import { NpUiAutoCompleteModule } from 'np-ui-lib';
+import { NpAutoCompleteModule } from 'np-ui-lib';
 ````
 ### HTML
 ````html
-<np-ui-auto-complete
+<np-auto-complete
     [(ngModel)]="user"
     [searchResult]="userList"
     (onSearch)="onSearchUser($event)">
-</np-ui-auto-complete>
+</np-auto-complete>
 ````
 ### Properties
 * `ngModel : any` **(Required to pass)**
@@ -27,7 +27,7 @@ Name of the property which need to display. Need to pass when search result is t
 Template to show in search results. Where **item** is each record from search result, and **keyword** is search keyword.
 ````HTML
     <ng-template #optionTemplateRef let-item="item" let-keyword="keyword">
-        <span [innerHTML]="item.name | npUiHighLight : keyword"></span><span> ({{item.age}})</span>
+        <span [innerHTML]="item.name | npHighLight : keyword"></span><span> ({{item.age}})</span>
     </ng-template>
 ````
 * `maxResultLimit : number`  
@@ -47,9 +47,9 @@ This method will be called when any search keyword changes.
 * For template based auto complete need to set highlight pipe as shown in example above.  
 To use highlight in templates, import below in root module,
 ````ts
-import { NpUiHightLightPipe, NpUiUtility } from 'np-ui-lib';
+import { NpHightLightPipe, NpUtility } from 'np-ui-lib';
 ````
 And add pipe in providers.
 ````ts
-providers: [NpUiHightLightPipe]
+providers: [NpHightLightPipe]
 ````
