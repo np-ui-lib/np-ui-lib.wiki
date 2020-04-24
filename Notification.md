@@ -1,16 +1,16 @@
-# np-ui-notification
+# np-notification
 ## Angular 9 Native Notification component.
 ### Import Module
 ````ts
-import { NpUiNotificationModule } from 'np-ui-lib';
+import { NpNotificationModule } from 'np-ui-lib';
 ````
 ### HTML
 ````html
-<np-ui-notification></np-ui-notification>
+<np-notification></np-notification>
 ````
 Place this HTML in your root app component. Only one component per application.
 ### Model
-Class `NpUiNotification` from 'np-ui-lib'.
+Class `NpNotification` from 'np-ui-lib'.
 Which has below properties:
 * `type : string` **(Required to pass)**  
 (Possible values are Success | Error | Warning | Info)  
@@ -20,14 +20,14 @@ Header string or HTML.
 String or HTML.
 * `autoCloseTimeout? : number` (default is 10000ms)(auto close time in milliseconds)
 ### Service
-Inject service `NpUiNotificationService` from 'np-ui-lib', to access methods in any component in app.
+Inject service `NpNotificationService` from 'np-ui-lib', to access methods in any component in app.
 ````ts
-constructor(private notificationService: NpUiNotificationService) { }
+constructor(private notificationService: NpNotificationService) { }
 ````
 ### Method of service
-* `show(msg : NpUiNotification)`
+* `show(msg : NpNotification)`
 ````ts
-var msg = new NpUiNotification({ message: "This is success", type: "Success", autoCloseTimeout: 5000 });
+var msg = new NpNotification({ message: "This is success", type: "Success", autoCloseTimeout: 5000 });
 this.notificationService.show(msg);
 ````
 * `closeAll()`  
