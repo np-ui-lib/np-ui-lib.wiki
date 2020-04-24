@@ -2,7 +2,7 @@
 ## Angular 9 Native Carousel component.
 ### Import Module
 ````ts
-import { NpUiCarouselModule } from 'np-ui-lib';
+import { NpCarouselModule } from 'np-ui-lib';
 ````
 ### HTML
 ````html
