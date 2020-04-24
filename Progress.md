@@ -1,12 +1,12 @@
-# np-ui-progress
+# np-progress
 ## Angular 9 Native Progress component.
 ### Import Module
 ````ts
-import { NpUiProgressModule } from 'np-ui-lib';
+import { NpProgressModule } from 'np-ui-lib';
 ````
 ### HTML
 ````html
-<np-ui-progress [value]="10"></np-ui-progress>
+<np-progress [value]="10"></np-progress>
 ````
 ### Properties
 * `value: number`  
