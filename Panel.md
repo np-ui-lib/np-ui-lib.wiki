@@ -1,14 +1,14 @@
-# np-ui-panel
+# np-panel
 ## Angular 9 Native Panel component.
 ### Import Module
 ````ts
-import { NpUiPanelModule } from 'np-ui-lib';
+import { NpPanelModule } from 'np-ui-lib';
 ````
 ### HTML
 ````html
-<np-ui-panel [title]="title" [id]="'pnlDetails'">
+<np-panel [title]="title" [id]="'pnlDetails'">
    <!-- Content goes here -->
-</np-ui-panel>
+</np-panel>
 ````
 ### Properties
 * `title : string | TemplateRef<any>` **(Required to pass)**  
