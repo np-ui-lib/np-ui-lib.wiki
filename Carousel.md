@@ -1,4 +1,4 @@
-# np-ui-carousel
+# np-carousel
 ## Angular 9 Native Carousel component.
 ### Import Module
 ````ts
@@ -6,7 +6,7 @@ import { NpUiCarouselModule } from 'np-ui-lib';
 ````
 ### HTML
 ````html
-<np-ui-carousel [items]="items"></np-ui-carousel>
+<np-carousel [items]="items"></np-carousel>
 ````
 ### Properties
 * `items: any[]` **(Required to pass)**  
