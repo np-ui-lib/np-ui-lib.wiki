@@ -1,14 +1,14 @@
-# np-ui-switch
+# np-switch
 ## Angular 9 Native Switch component.
 ### Import Module
 ````ts
-import { NpUiSwitchModule } from 'np-ui-lib';
+import { NpSwitchModule } from 'np-ui-lib';
 ````
 ### HTML
 ````html
-<np-ui-switch 
+<np-switch 
     [(ngModel)]="isAllow">
-</np-ui-switch>
+</np-switch>
 ````
 ### Properties
 * `ngModel : boolean` **(Required to pass)**
