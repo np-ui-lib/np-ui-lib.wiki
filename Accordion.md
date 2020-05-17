@@ -26,7 +26,7 @@ Set max height to panel in px.
 * `defaultOpenIndex: number`  
 If default open index property is set then this panel will be set as open on load time.
 * `allowMultipleOpen: boolean`  
-Set this to true, to open only one panel at a time, previous will be closed automatically.  
+Set this to true, to open only one panel at a time, others will be closed automatically.  
 Default value is false.  
 * `styleClass : string`  
 Add extra class on root element of component.   
