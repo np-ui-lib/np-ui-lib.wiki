@@ -31,7 +31,3 @@ Add extra class on root element of component.
 Open modal overlay.  
 * `close()`  
 Close modal overlay. 
-* `showLoader()`  
-Show loader in modal.  
-* `hideLoader()`  
-Hide loader in modal.
