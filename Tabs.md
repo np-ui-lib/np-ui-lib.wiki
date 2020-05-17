@@ -38,10 +38,6 @@ Use pre-defined classes like np-pn-success, np-pn-danger, np-pn-warning, np-pn-i
 Select tab by id.  
 * `selectTabByIndex(idx: number)`   
 Select tab by tab index, index start with 0.  
-* `showLoader()`   
-Show loader.
-* `hideLoader()`   
-Hide loader.
 
 ### Apis of np-tabs component
 * `onTabChange(tab : NpTabComponent)`  
