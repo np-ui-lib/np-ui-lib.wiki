@@ -178,12 +178,6 @@ import { NpUiDataGridModule } from 'np-ui-lib';
 1.  `deSelectAll()`  
     deselect all rows  
       
-1.  `showLoader()`  
-    show loader icon into grid UI  
-      
-1.  `hideLoader()`  
-    hide loader icon from grid UI  
-      
 1. `showColumnByIndex(idx: number)`  
     show column by index value. Start with index 0.  
       
