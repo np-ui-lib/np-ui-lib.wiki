@@ -40,6 +40,10 @@ Maximum records to be display in search result.
 Minimum characters required to search.
 * `styleClass : string`  
 Add extra class on root element of component.
+* `isTreeView: boolean`  
+Set treeview inside tags, pass `searchResult ` with type of **BehaviorSubject<NpTreeViewItem[]>**.
+Default value is false.
+
 ### Methods
 * `onChange(value : any)`  
 Change event.
