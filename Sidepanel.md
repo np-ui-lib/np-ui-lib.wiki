@@ -17,9 +17,7 @@ import { NpSidepanelModule } from 'np-ui-lib';
 Default is on left side.  
 * `right : number`    
 * `height : number | string`    
-If pass as number then then consider in px.  
 * `width : number | string`    
-If pass as number then then consider in px.  
 
 ### Apis
 * `open()`  
