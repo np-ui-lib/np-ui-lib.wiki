@@ -6,15 +6,15 @@ import { NpTooltipModule } from 'np-ui-lib';
 ````
 ### HTML
 ````html
-<span np-tooltip [text]="'This is left tooltip.'" [placement]="'left'">
+<span [np-tooltip]="'This is left tooltip.'" [placement]="'left'">
     Hover me for left tooltip
 </span>
 ````
 ### Properties
-* `text: string | TemplateRef<any>`  
+* `np-tooltip: string | TemplateRef<any>`  
 string text to show on tooltip
 ````html
-    <span np-tooltip [text]="tooltipBottom" [placement]="'bottom'">
+    <span [np-tooltip]="tooltipBottom" [placement]="'bottom'">
         Hover me for bottom tooltip
         <ng-template #tooltipBottom>
             <i>This is bottom tooltip.</i>
